@@ -221,3 +221,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# File kunci rahasia
+soal_4/keys/*.bin
